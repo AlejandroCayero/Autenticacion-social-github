@@ -1,4 +1,5 @@
 PROYECTO: AUTENTICACIÓN SOCIAL CON GITHUB
+
 Este proyecto implementa un sistema de login utilizando GitHub como proveedor, Strapi 5 para la gestión de usuarios y Next.js 16 para la interfaz de usuario.
 
 CONFIGURACIÓN DEL BACKEND (STRAPI)
